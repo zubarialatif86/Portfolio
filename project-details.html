@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details | MindEase App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .detail-section { padding: 10rem 7%; background: var(--bg-color); min-height: 100vh; }
+        .back-btn { display: inline-block; padding: 1rem 2rem; background: var(--main-color); color: var(--second-bg-color); border-radius: 2rem; margin-bottom: 3rem; font-weight: 600; text-decoration: none; transition: .3s; font-size: 1.4rem; }
+        .project-header { margin-bottom: 4rem; text-align: center; }
+        .grid-container { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+        .gallery-container { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+        .gallery-container img { width: 100%; border-radius: 1.5rem; border: 2px solid var(--main-color); transition: .3s; }
+        .gallery-container img:hover { transform: scale(1.03); filter: brightness(1.1); }
+        .content-box h3 { font-size: 2.8rem; color: var(--main-color); margin-bottom: 1.5rem; margin-top: 2rem; }
+        .content-box p { font-size: 1.6rem; line-height: 1.6; margin-bottom: 1.5rem; color: var(--text-color); opacity: 0.9; }
+        .features-list { list-style: none; font-size: 1.6rem; }
+        .features-list li { margin-bottom: 1.2rem; line-height: 1.4; }
+        .features-list i { color: var(--main-color); margin-right: 1rem; }
+        
+        .tech-stack-tag { display: inline-block; padding: 0.5rem 1.5rem; background: rgba(0, 238, 255, 0.1); color: var(--main-color); border-radius: 5px; margin-right: 10px; margin-top: 10px; font-weight: 600; border: 1px solid var(--main-color); }
+
+        @media (max-width: 991px) { .grid-container { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <section class="detail-section">
+        <a href="index.html#portfolio" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Back to Portfolio</a>
+
+        <div class="project-header">
+            <h2 class="heading">MindEase <span>Stress App</span></h2>
+        </div>
+
+        <div class="grid-container">
+            <div class="gallery-container">
+                <img src="Dashboard.jpeg" alt="Dashboard Hub">
+                <img src="Meditation.jpeg" alt="Breathing Exercises"> 
+                <img src="Remainder.jpeg" alt="Daily Reminders">
+                <img src="Analytics.jpeg" alt="Visual Analytics">
+            </div>
+
+            <div class="content-box">
+                <h3>Project Overview</h3>
+                <p>MindEase is a mental wellness Android application designed to bridge the gap between technology and emotional health. It empowers users to monitor stress levels and practice mindfulness through a sleek, modern interface.</p>
+                
+                <h3>App Walkthrough</h3>
+                <ul class="features-list">
+                    <li><i class="fa-solid fa-layer-group"></i> <b>Wellness Dashboard:</b> A personalized hub with "Glassmorphism" UI for easy tool access.</li>
+                    <li><i class="fa-solid fa-wind"></i> <b>Calm Tools:</b> Integrated 4-2-6 breathing method and Zen Mode for instant relaxation.</li>
+                    <li><i class="fa-solid fa-bell"></i> <b>Smart Intentions:</b> Proactive reminders for hydration, mood checks, and digital detox.</li>
+                    <li><i class="fa-solid fa-chart-line"></i> <b>Data Insights:</b> Dynamic line and bar charts to track weekly stress and anxiety trends.</li>
+                </ul>
+
+                <h3>Future Enhancements</h3>
+                <ul class="features-list">
+                    <li><i class="fa-solid fa-robot"></i> <b>AI Chatbot:</b> Integrating an AI assistant for immediate emotional support.</li>
+                    <li><i class="fa-solid fa-watch-fitness"></i> <b>Wearable Sync:</b> Connecting with smartwatches to track real-time heart rate variability (HRV).</li>
+                    <li><i class="fa-solid fa-users"></i> <b>Community Space:</b> A secure, anonymous forum for users to share wellness journeys.</li>
+                </ul>
+
+                <h3>Tech Stack</h3>
+                <div class="tech-tags">
+                    <span class="tech-stack-tag">Android Studio</span>
+                    <span class="tech-stack-tag">Java</span>
+                    <span class="tech-stack-tag">XML</span>
+                    <span class="tech-stack-tag">Firebase</span>
+                    <span class="tech-stack-tag">MPAndroidChart</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
