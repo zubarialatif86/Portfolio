@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Payroll System | Zubaria Latif</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background: #0a0a0a; color: #f0f0f0; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 5rem 2rem; }
+        .back-link { display: inline-block; margin-bottom: 2rem; color: #e63946; text-decoration: none; font-size: 1.2rem; transition: 0.3s; font-weight: 500; }
+        .back-link:hover { letter-spacing: 1px; color: #ff6b6b; }
+        h1 { font-size: 3.5rem; margin-bottom: 1rem; text-shadow: 2px 2px 5px rgba(230,57,70,0.3); }
+        h1 span { color: #e63946; }
+        .image-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0; }
+        .gallery-item { background: #111; border-radius: 1rem; border: 2px solid #e63946; overflow: hidden; transition: transform 0.3s; }
+        .gallery-item:hover { transform: scale(1.02); box-shadow: 0 8px 25px rgba(230,57,70,0.5); }
+        .gallery-img { width: 100%; height: 200px; object-fit: cover; }
+        .img-caption { padding: 0.8rem; text-align: center; font-size: 0.9rem; color: #e63946; background: #1a1a1a; }
+        .description { background: #111; padding: 2rem; border-radius: 2rem; margin: 2rem 0; border-left: 5px solid #e63946; }
+        .description h2 { font-size: 2rem; margin-bottom: 1rem; color: #e63946; }
+        .tech-list { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
+        .tech-list span { background: #e63946; color: #0a0a0a; padding: 0.5rem 1.2rem; border-radius: 2rem; font-weight: 700; }
+        .btn { display: inline-block; padding: 1rem 2rem; background: #e63946; border-radius: 4rem; color: #0a0a0a; text-decoration: none; font-weight: 700; margin-top: 2rem; transition: 0.3s; }
+        .btn:hover { background: #ff4757; box-shadow: 0 0 20px #e63946; transform: scale(1.02); color: #fff; }
+        footer { text-align: center; padding: 2rem; background: #111; margin-top: 3rem; border-top: 1px solid #e63946; }
+        .console-snippet { background: #1e1e1e; padding: 1rem; border-radius: 1rem; font-family: 'Courier New', monospace; font-size: 0.9rem; color: #e63946; margin: 1.5rem 0; border-left: 3px solid #e63946; }
+        @media (max-width: 768px) { h1 { font-size: 2.5rem; } .container { padding: 3rem 1.5rem; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to Portfolio</a>
+        <h1>Employee <span>Payroll System</span></h1>
+        <p style="font-size: 1.2rem; margin-bottom: 1.5rem;">C# console application that automates salary processing, tax deductions, and payslip generation.</p>
+
+        <!-- Image Gallery with remaining two images (payroll image removed) -->
+        <div class="image-gallery" data-aos="fade-up">
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=400&h=250&fit=crop" alt="Console Application" class="gallery-img"><div class="img-caption"><i class="fa-solid fa-terminal"></i> C# Console Interface</div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1554774853-719586f82d77?w=400&h=250&fit=crop" alt="Employee Records" class="gallery-img"><div class="img-caption"><i class="fa-solid fa-database"></i> Employee Database (JSON)</div></div>
+        </div>
+
+        <div class="console-snippet" data-aos="fade-up">
+            <i class="fa-solid fa-terminal"></i> &gt; PayrollEngine.exe --process-month March<br>
+            [INFO] Loading employee data from employees.json<br>
+            [INFO] Calculating salaries for 42 employees...<br>
+            [SUCCESS] Payslips generated in /output/March_2026/<br>
+            [SUMMARY] Total payroll: $78,340.50 | Taxes deducted: $12,104.30
+        </div>
+
+        <div class="description" data-aos="fade-up">
+            <h2>Project Overview</h2>
+            <p>The <strong>Employee Payroll System</strong> is a full-featured C# console application for small businesses. It manages employee records, processes monthly salaries, applies tax deductions, and generates payslips – all without a database (uses JSON file storage).</p>
+            <p><strong>Key features:</strong></p>
+            <ul style="margin-left: 2rem; margin-bottom: 1rem;">
+                <li>Add/edit/delete employees (ID, name, department, basic salary, bank)</li>
+                <li>Mark attendance & overtime – automatic salary adjustment</li>
+                <li>Tax calculation based on custom tax slabs</li>
+                <li>Generate monthly payroll report (console + save to file)</li>
+                <li>Print individual payslips as text files</li>
+                <li>Admin menu with password protection</li>
+            </ul>
+            <div class="tech-list"><span>C# (.NET 8)</span><span>Console App</span><span>JSON Serialization</span><span>File I/O</span><span>LINQ</span></div>
+        </div>
+
+        <div class="description" data-aos="fade-up" data-aos-delay="100">
+            <h2>What I Built</h2>
+            <p>I developed the entire system solo using object-oriented principles (Employee, PayrollProcessor, TaxCalculator classes). The menu-driven interface includes error handling, input validation, and auto-backup of previous month's data. It runs on any Windows/Linux machine with .NET runtime.</p>
+        </div>
+
+        <div class="description" data-aos="fade-up" data-aos-delay="200">
+            <h2>Unique Features</h2>
+            <ul style="margin-left: 2rem;">
+                <li><i class="fa-solid fa-chart-line"></i> Monthly analytics – highest/lowest salary, total tax</li>
+                <li><i class="fa-solid fa-print"></i> Bulk payslip generation (one click for all employees)</li>
+                <li><i class="fa-solid fa-shield-alt"></i> Role-based access (Admin vs Viewer)</li>
+                <li><i class="fa-solid fa-save"></i> Auto-backup before processing new month</li>
+            </ul>
+        </div>
+
+        <a href="index.html#portfolio" class="btn"><i class="fa-solid fa-arrow-right"></i> View Other Projects</a>
+    </div>
+    <footer><p>© 2026 Zubaria Latif | Employee Payroll System (C# Console)</p></footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>

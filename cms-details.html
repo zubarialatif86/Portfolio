@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Management System | Zubaria Latif</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background: #0a0a0a; color: #f0f0f0; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 5rem 2rem; }
+        .back-link { display: inline-block; margin-bottom: 2rem; color: #e63946; text-decoration: none; font-size: 1.2rem; transition: 0.3s; font-weight: 500; }
+        .back-link:hover { letter-spacing: 1px; color: #ff6b6b; }
+        h1 { font-size: 3.5rem; margin-bottom: 1rem; text-shadow: 2px 2px 5px rgba(230,57,70,0.3); }
+        h1 span { color: #e63946; }
+        .image-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0; }
+        .gallery-item { background: #111; border-radius: 1rem; border: 2px solid #e63946; overflow: hidden; transition: transform 0.3s; }
+        .gallery-item:hover { transform: scale(1.02); box-shadow: 0 8px 25px rgba(230,57,70,0.5); }
+        .gallery-img { width: 100%; height: 200px; object-fit: cover; }
+        .img-caption { padding: 0.8rem; text-align: center; font-size: 0.9rem; color: #e63946; background: #1a1a1a; }
+        .description { background: #111; padding: 2rem; border-radius: 2rem; margin: 2rem 0; border-left: 5px solid #e63946; }
+        .description h2 { font-size: 2rem; margin-bottom: 1rem; color: #e63946; }
+        .tech-list { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
+        .tech-list span { background: #e63946; color: #0a0a0a; padding: 0.5rem 1.2rem; border-radius: 2rem; font-weight: 700; }
+        .btn { display: inline-block; padding: 1rem 2rem; background: #e63946; border-radius: 4rem; color: #0a0a0a; text-decoration: none; font-weight: 700; margin-top: 2rem; transition: 0.3s; }
+        .btn:hover { background: #ff4757; box-shadow: 0 0 20px #e63946; transform: scale(1.02); color: #fff; }
+        footer { text-align: center; padding: 2rem; background: #111; margin-top: 3rem; border-top: 1px solid #e63946; }
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin: 2rem 0; }
+        .stat-card { background: #1a1a1a; padding: 1.5rem; border-radius: 1rem; text-align: center; border-bottom: 3px solid #e63946; }
+        .stat-card i { font-size: 2.5rem; color: #e63946; margin-bottom: 0.5rem; }
+        @media (max-width: 768px) { h1 { font-size: 2.5rem; } .container { padding: 3rem 1.5rem; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to Portfolio</a>
+        <h1>Complaint <span>Management System</span></h1>
+        <p style="font-size: 1.2rem; margin-bottom: 1.5rem;">Web-based portal to submit, track, and resolve complaints with role-based dashboards.</p>
+
+        <!-- Image Gallery with relevant project visuals -->
+        <div class="image-gallery" data-aos="fade-up">
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop" alt="Admin Dashboard" class="gallery-img"><div class="img-caption"><i class="fa-solid fa-chart-line"></i> Admin Dashboard – Analytics & Overview</div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=400&h=250&fit=crop" alt="Complaint Form" class="gallery-img"><div class="img-caption"><i class="fa-solid fa-pen-to-square"></i> User Complaint Submission Form</div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&h=250&fit=crop" alt="Admin Panel" class="gallery-img"><div class="img-caption"><i class="fa-solid fa-user-shield"></i> Admin Panel – Assign & Resolve</div></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop" alt="Reports" class="gallery-img"><div class="img-caption"><i class="fa-solid fa-chart-simple"></i> Real-time Reports & Trends</div></div>
+        </div>
+
+        <div class="stats-grid" data-aos="fade-up">
+            <div class="stat-card"><i class="fa-solid fa-ticket-alt"></i><h3>500+</h3><p>Complaints Processed</p></div>
+            <div class="stat-card"><i class="fa-solid fa-clock"></i><h3>48h</h3><p>Avg Resolution Time</p></div>
+            <div class="stat-card"><i class="fa-solid fa-users"></i><h3>3 Roles</h3><p>Admin | Agent | User</p></div>
+        </div>
+
+        <div class="description" data-aos="fade-up">
+            <h2>Project Overview</h2>
+            <p>The <strong>Complaint Management System (CMS)</strong> digitizes complaint handling – users submit tickets, agents update status, and admins generate reports. Built with PHP/MySQL, it replaces paper-based systems.</p>
+            <p><strong>Key features:</strong></p>
+            <ul style="margin-left: 2rem; margin-bottom: 1rem;">
+                <li>Complaint submission with category & priority</li>
+                <li>Admin dashboard to assign/resolve complaints</li>
+                <li>Automated email notifications</li>
+                <li>Analytics dashboard with charts</li>
+                <li>Role-based access (Admin, Agent, User)</li>
+            </ul>
+            <div class="tech-list"><span>PHP</span><span>MySQL</span><span>HTML/CSS</span><span>JavaScript</span><span>Bootstrap</span><span>AJAX</span></div>
+        </div>
+
+        <div class="description" data-aos="fade-up" data-aos-delay="100">
+            <h2>My Role</h2>
+            <p>I designed the front-end UI, implemented complaint submission with validation, integrated database, and built the real-time notification system using AJAX. I also contributed to responsive design and testing.</p>
+        </div>
+
+        <div class="description" data-aos="fade-up" data-aos-delay="200">
+            <h2>Unique Features</h2>
+            <ul style="margin-left: 2rem;">
+                <li><i class="fa-solid fa-chart-pie" style="color:#e63946;"></i> Graphical analytics dashboard</li>
+                <li><i class="fa-solid fa-envelope"></i> Auto-responder emails</li>
+                <li><i class="fa-solid fa-star-of-life"></i> Priority escalation matrix</li>
+                <li><i class="fa-solid fa-download"></i> Export reports as CSV/PDF</li>
+            </ul>
+        </div>
+
+        <a href="index.html#portfolio" class="btn"><i class="fa-solid fa-arrow-right"></i> View Other Projects</a>
+    </div>
+    <footer><p>© 2026 Zubaria Latif | Complaint Management System</p></footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>
